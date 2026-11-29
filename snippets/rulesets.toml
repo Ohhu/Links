@@ -83,6 +83,10 @@ group = "💧 Telegram"
 ruleset = "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/Telegram.list"
 
 [[rulesets]]
+group = "🔮 Oracle"
+ruleset = "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Surge/Oracle/Oracle.list"
+
+[[rulesets]]
 group = "🍭 Proxy"
 ruleset = "https://cdn.jsdelivr.net/gh/ACL4SSR/ACL4SSR@master/Clash/ProxyGFWlist.list"
 
