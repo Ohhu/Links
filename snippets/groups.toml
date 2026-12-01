@@ -7,7 +7,7 @@
 #   各分组内节点引用统一序列（含停用的地区组）：
 #   🪻 Residential → 🥮 HongKong → 💐 HongKong → 🌼 Korea → 🍣 Japan
 #   → 🌸 Japan → 🏵 Singapore → 🧇 Germany → 🌺 SelfHost → 🍔 U.S. → 🌹 U.S.
-#   💐 / 🌼 / 🌸 / 🏵 / 🌹 地区组及其测速组暂时停用，住宅与自建保留。
+#   💐 / 🏵 / 🌹 地区组及其测速组暂时停用，住宅与自建保留。
 #   例外：⚡️ Google / ✨ YouTube / 💧 Telegram / 🍭 Proxy 中 []🌺 SelfHost 置顶
 #   ☯ AdJust 中 []🌺 SelfHost 紧随 []🍭 Proxy 之后
 #   []☀️ DIRECT、[]🍭 Proxy 保持各分组原位不动，正则规则保持在序列末尾
@@ -24,47 +24,47 @@
 [[custom_groups]]
 name = '☯ AdJust'
 type = "select"
-rule = ['[]☀️ DIRECT', '[]🍭 Proxy', '[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🍔 U.S.', '^(?!.*自建\s*\|).*?[1-9]\.\dx$']
+rule = ['[]☀️ DIRECT', '[]🍭 Proxy', '[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🍔 U.S.', '^(?!.*自建\s*\|).*?[1-9]\.\dx$']
 
 [[custom_groups]]
 name = '💧 Telegram'
 type = "select"
-rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|).*?(新加坡|SGP).*?[x\d\)]$', '[]☀️ DIRECT']
+rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|).*?(新加坡|SGP).*?[x\d\)]$', '[]☀️ DIRECT']
 
 [[custom_groups]]
 name = '🌌 Assistant'
 type = "select"
-rule = ['[]🪻 Residential', '[]🍣 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)(GPT.*?[\dx\]]$|.*?(新加坡|SGP).*?[x\d\)]$|.*?(美国|USA).*?[x\d\)]$|.*?(日本|JP).*?[x\d\)]$)']
+rule = ['[]🪻 Residential', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)(GPT.*?[\dx\]]$|.*?(新加坡|SGP).*?[x\d\)]$|.*?(美国|USA).*?[x\d\)]$|.*?(日本|JP).*?[x\d\)]$)']
 
 [[custom_groups]]
 name = '𝕏 Twitter'
 type = "select"
-rule = ['[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)(GPT.*?[\dx\]]$|.*?(香港|HK).*?[x\d\)]$|.*?(新加坡|SGP).*?[x\d\)]$|.*?(美国|USA).*?[x\d\)]$|.*?(日本|JP).*?[x\d\)]$)']
+rule = ['[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)(GPT.*?[\dx\]]$|.*?(香港|HK).*?[x\d\)]$|.*?(新加坡|SGP).*?[x\d\)]$|.*?(美国|USA).*?[x\d\)]$|.*?(日本|JP).*?[x\d\)]$)']
 
 [[custom_groups]]
 name = '🍭 Proxy'
 type = "select"
-rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]☀️ DIRECT', '^(?!.*自建\s*\|)[^\d].*']
+rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]☀️ DIRECT', '^(?!.*自建\s*\|)[^\d].*']
 
 [[custom_groups]]
 name = '🧩 Manual'
 type = "select"
-rule = ['[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '[]☀️ DIRECT', '[]🍭 Proxy', '^(?!.*自建\s*\|).*((香港|HK)|(新加坡|SGP)).*?[x\d\)]$']
+rule = ['[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '[]☀️ DIRECT', '[]🍭 Proxy', '^(?!.*自建\s*\|).*((香港|HK)|(新加坡|SGP)).*?[x\d\)]$']
 
 [[custom_groups]]
 name = '⚡️ Google'
 type = "select"
-rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)[^\d冷].*']
+rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)[^\d冷].*']
 
 [[custom_groups]]
 name = '🔮 Oracle'
 type = "select"
-rule = ['[]☀️ DIRECT', '[]🍭 Proxy', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '^(?!.*自建\s*\|)[^\d冷].*']
+rule = ['[]☀️ DIRECT', '[]🍭 Proxy', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '^(?!.*自建\s*\|)[^\d冷].*']
 
 [[custom_groups]]
 name = '✨ YouTube'
 type = "select"
-rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)[^\d冷].*', '[]☀️ DIRECT']
+rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🍔 U.S.', '[]🍭 Proxy', '^(?!.*自建\s*\|)[^\d冷].*', '[]☀️ DIRECT']
 
 # [[custom_groups]]
 # name = '🏖 OpenAI'
@@ -79,7 +79,7 @@ rule = ['[]🌺 SelfHost', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japa
 [[custom_groups]]
 name = '💫 FCM'
 type = "select"
-rule = ['[]☀️ DIRECT', '[]🍭 Proxy', '[]🪻 Residential', '[]🥮 HongKong', '[]🍣 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '^(?!.*自建\s*\|)[^\d冷].*']
+rule = ['[]☀️ DIRECT', '[]🍭 Proxy', '[]🪻 Residential', '[]🥮 HongKong', '[]🌼 Korea', '[]🍣 Japan', '[]🌸 Japan', '[]🧇 Germany', '[]🌺 SelfHost', '[]🍔 U.S.', '^(?!.*自建\s*\|)[^\d冷].*']
 
 [[custom_groups]]
 name = '🌟 GlobalMedia'
@@ -121,20 +121,20 @@ rule = ['[]🥮 url-test', '^(?!.*自建\s*\|).*🍁\s*\|\s*香港\b.*$']
 # type = "select"
 # rule = ['[]🍙 url-test', '(韩国.*0\.\d|KR.*0\.\d)']
 
-# [[custom_groups]]
-# name = '🌼 Korea'
-# type = "select"
-# rule = ['[]🌼 url-test', '^(?!.*自建\s*\|).*?(韩国|KR).*?[x\d\)]$']
+[[custom_groups]]
+name = '🌼 Korea'
+type = "select"
+rule = ['[]🌼 url-test', '^(?!.*自建\s*\|).*?(韩国|KR).*?[x\d\)]$']
 
 [[custom_groups]]
 name = '🍣 Japan'
 type = "select"
 rule = ['[]🍣 url-test', '^(?!.*自建\s*\|).*🍁\s*\|\s*日本\b.*$']
 
-# [[custom_groups]]
-# name = '🌸 Japan'
-# type = "select"
-# rule = ['[]🌸 url-test', '^(?!.*自建\s*\|)(?!.*🍁\s*\|).*?(日本|JP).*?[x\d\)]$']
+[[custom_groups]]
+name = '🌸 Japan'
+type = "select"
+rule = ['[]🌸 url-test', '^(?!.*自建\s*\|)(?!.*🍁\s*\|).*?(日本|JP).*?[x\d\)]$']
 
 # [[custom_groups]]
 # name = '🍛 Singapore'
@@ -228,12 +228,12 @@ interval = 400
 # url = 'http://www.gstatic.com/generate_204'
 # interval = 400
 
-# [[custom_groups]]
-# name = '🌼 url-test'
-# type = "url-test"
-# rule = ['^(?!.*自建\s*\|).*?(韩国|KR).*?[x\d\)]$']
-# url = 'http://www.gstatic.com/generate_204'
-# interval = 400
+[[custom_groups]]
+name = '🌼 url-test'
+type = "url-test"
+rule = ['^(?!.*自建\s*\|).*?(韩国|KR).*?[x\d\)]$']
+url = 'http://www.gstatic.com/generate_204'
+interval = 400
 
 [[custom_groups]]
 name = '🍣 url-test'
@@ -242,12 +242,12 @@ rule = ['^(?!.*自建\s*\|).*🍁\s*\|\s*日本\b.*$']
 url = 'http://www.gstatic.com/generate_204'
 interval = 400
 
-# [[custom_groups]]
-# name = '🌸 url-test'
-# type = "url-test"
-# rule = ['^(?!.*自建\s*\|)(?!.*🍁\s*\|).*?(日本|JP).*?[x\d\)]$']
-# url = 'http://www.gstatic.com/generate_204'
-# interval = 400
+[[custom_groups]]
+name = '🌸 url-test'
+type = "url-test"
+rule = ['^(?!.*自建\s*\|)(?!.*🍁\s*\|).*?(日本|JP).*?[x\d\)]$']
+url = 'http://www.gstatic.com/generate_204'
+interval = 400
 
 # [[custom_groups]]
 # name = '🍛 url-test'
